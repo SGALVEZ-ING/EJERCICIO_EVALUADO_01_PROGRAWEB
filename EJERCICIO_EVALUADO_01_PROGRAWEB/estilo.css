@@ -1,0 +1,139 @@
+
+html,body{
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    text-align: center;
+    font-style: Arial, sans-serif;
+    padding-left: 0; 
+    padding-right: 0;      
+}
+
+main{
+    margin: 0px;
+    padding: 0px;
+    display: flex; 
+    display: grid;
+    grid-template-columns: 1 1 1;
+    grid-template-rows: auto;
+    gap: 20px;
+    text-align: center;
+    font-style: Arial, sans-serif;
+}
+
+#barra{
+    display: inline-block;
+    width: 400px;
+    height: 400px;
+    margin: 0px;
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+
+#LOGO{
+    width: 100px;
+    height: 50px;
+}
+
+#LOGO_ORIG{
+    width: 100px;
+    height: 50px;
+    background-color: red;
+    
+}
+
+button{
+    background-color: red;
+    width: 100px;
+    height: 50px;
+    border-radius: 10%;
+}
+
+
+.centro{
+    background-color: linear-gradient(to bottom, red, white);
+    text-align: left;
+}
+
+.color{
+    background: linear-gradient(to bottom, red, white);
+}
+
+h2{
+    text-align: left;
+}
+
+
+#imagen_mario{
+    width: 1000px;
+    height: 300px;
+    margin: 0px;
+    border-radius: 3%;
+
+
+}
+
+#UNA{
+    width: 200px;
+    height: 100px;
+    border-radius: 3%;
+}
+
+#DOS{
+    width: 200px;
+    height: 100px;
+    border-radius: 3%;
+}
+
+#TRES{
+    width: 200px;
+    height: 100px;
+    border-radius: 3%;
+}
+
+
+.contenedor { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr ;
+    grid-template-rows: auto auto auto;
+    gap: 20px;
+}
+
+section{
+    margin: 0; 
+    padding: 0; 
+    left: 40px;
+}
+
+
+.uno{
+    border: 1cap;
+    grid-column: 1;
+    grid-row: 1;
+    text-align: center;
+    border-style: double;
+}
+
+.dos{
+    border: 1cap;
+    grid-column: 2;
+    grid-row: 1;
+    text-align: center;
+    border-style: double;
+}
+
+.tres{  
+    border: 1cap;
+    grid-column: 3;
+    grid-row: 1;
+    text-align: center;
+    border-style: double;
+}
+
+.BOTON_2{
+    background-color: royalblue;
+    border-radius: 10%;
+}
